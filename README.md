@@ -14,7 +14,6 @@ Admins can **create roles, departments, permissions, and users** from a secure d
 - 🧩 Permissions with Action-Level Control (Create / Read / Update / Delete)
 - 🧭 Protected Routes on Frontend
 - 🛡 Backend Authorization Middleware
-- 📱 Fully Responsive Dashboard UI
 - ⚡ Fast API with Express.js + MongoDB
 - ✨ Beautiful UI using Tailwind CSS
 

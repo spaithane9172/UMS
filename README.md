@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛡️ User Management System — RBAC + Department Control
 
-## Getting Started
+This project is a **Role-Based Access Control (RBAC)** enabled  
+**User Management System**, where users are assigned a **Role + Department** to determine what actions they are allowed to perform.
 
-First, run the development server:
+Admins can **create roles, departments, permissions, and users** from a secure dashboard — fully validated with backend authorization.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔐 Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- 🔑 JWT Authentication with HttpOnly Cookies
+- 🏢 Roles + Departments based Access System
+- 🧩 Permissions with Action-Level Control (Create / Read / Update / Delete)
+- 🧭 Protected Routes on Frontend
+- 🛡 Backend Authorization Middleware
+- 📱 Fully Responsive Dashboard UI
+- ⚡ Fast API with Express.js + MongoDB
+- ✨ Beautiful UI using Tailwind CSS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+| Layer                | Technology                   |
+| -------------------- | ---------------------------- |
+| **Frontend**         | Next.js, React, Tailwind CSS |
+| **Backend**          | Node.js, Express.js          |
+| **Database**         | MongoDB with Mongoose        |
+| **Authentication**   | JWT + HttpOnly Cookies       |
+| **State Management** | React Context API            |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧩 Concepts Implemented
 
-## Deploy on Vercel
+- Component-based UI Architecture
+- CRUD Operations with Access Control
+- Validation on both Client and Server
+- Secure cookie-based authentication
+- Reusable API Service Structure
+- Dynamic Rendering based on Permission
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📸 Screenshots
+
+### 🔑 Login Page
+
+![Login Screenshot](./screenshot/login.png)
+
+### 👋 Welcome Dashboard
+
+![Welcome Screenshot](./screenshot/welcome.png)
+
+### 📍 Users Table — Protected Page
+
+![User Table Screenshot](./screenshot/usertable.png)
+
+---

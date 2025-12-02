@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import TopBar from "@/components/TopBar/TopBar";
+import AuthContextProvider from "@/context/UserAuthenticationContext";
+import SideNavbar from "@/components/dashboard/SideNavbar";
+import RootLayoutDesign from "./RootLayoutDesign";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +31,17 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <AuthContextProvider>
+          <TopBar />
+
+          {/* <div className="flex pt-[14vh] h-screen">
+            <div className="w-1/4 h-[86vh] border-r border-slate-600 shadow-lg pt-3">
+              <SideNavbar />
+            </div>
+            <div className="w-3/4 overflow-y-scroll">{children}</div>
+          </div> */}
+          <RootLayoutDesign children={children} />
+        </AuthContextProvider>
       </body>
     </html>
   );
